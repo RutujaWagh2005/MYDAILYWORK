@@ -1,0 +1,32 @@
+body {
+    font-family: Arial;
+    text-align: center;
+    padding: 20px;
+}
+
+.menu {
+    
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 25%;
+    margin: auto;
+} 
+
+.btn {
+    padding: 12px;
+    background: rgba(128, 128, 128, 0.795);
+    color: #fff;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.btn:hover {
+    background: black;
+}
+
+@media (max-width: 600px) {
+    .menu {
+        width: 90%;
+    }
+}
